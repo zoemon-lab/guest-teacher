@@ -1,0 +1,27 @@
+{
+  "name": "ゲストティーチャー｜地域・保護者の協力者の名簿と依頼の履歴",
+  "short_name": "ゲストティーチャー",
+  "description": "協力者：氏名・所属や肩書・分野（職業講話・昔の遊び・戦争や地域の歴史・農業・伝統文化・英語や外国の話・防災・福祉・環境・部活動の指導など、自由に足せる）・連絡先・都合（曜日・時間帯）・謝礼（あり・なし・金額）・保護者なら子どもの学年・メモ。",
+  "id": "/guest-teacher/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#65a30d",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
